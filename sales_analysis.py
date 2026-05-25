@@ -8,7 +8,7 @@ import pandas as pd
 # LOAD DATASET
 # ---------------------------------------------------------
 
-df = pd.read_csv(r"C:\Users\sd\OneDrive\PRACTICE\train.csv")
+df = pd.read_csv(r"C:\Users\sd\OneDrive\Documents\Desktop\Sales_Data_Analysis_Project\train.csv")
 
 # =========================================================
 # BASIC CLEANING
